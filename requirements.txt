@@ -1,0 +1,8 @@
+aiogram
+langchain
+chromadb
+ollama
+pdfplumber
+pytesseract
+Pillow
+python-dotenv
